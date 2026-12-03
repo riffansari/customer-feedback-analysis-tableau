@@ -2,7 +2,7 @@
 
 An interactive Tableau dashboard that turns British Airways customer reviews into a clear view of satisfaction by service area, country, aircraft and month.
 
-> **Dataset:** customer reviews of British Airways (`ba_reviews.csv`). Each review has an overall rating and six service ratings (seat comfort, cabin staff service, food and beverages, ground service, value for money and entertainment), plus traveller type, seat type, aircraft, route, review date and flight date. Reviews are joined to a country reference table (`Countries.csv`) for country, continent and region.
+> **Dataset:** customer reviews of British Airways (`ba-reviews.csv`). Each review has an overall rating and six service ratings (seat comfort, cabin staff service, food and beverages, ground service, value for money and entertainment), plus traveller type, seat type, aircraft, route, review date and flight date. Reviews are joined to a country reference table (`countries.csv`) for country, continent and region.
 
 ---
 
